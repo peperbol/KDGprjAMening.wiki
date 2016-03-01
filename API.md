@@ -1,8 +1,6 @@
 
 ## GET /questions/get/<phase id>
 Geeft een lijst van alle publieke vragen betreffende deze fase
-
-
 ## GET /questions/getall
 Geeft een lijst van alle publieke vragen
 ## POST /questions/answer/
