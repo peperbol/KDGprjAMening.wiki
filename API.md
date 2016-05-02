@@ -8,7 +8,7 @@ Deze wordt voornamelijk gebruikt om te comuniceren met onze mobiele applicatie
       "error": "id not found."  
     }  
 
-## GET /questions/getlist/<phase id>
+## GET /questions/getlist/< phase id >
 Geeft een lijst van alle publieke vraag id's betreffende deze fase
 
 #### reponse voorbeeld
@@ -28,14 +28,15 @@ Geeft een lijst van alle publieke vraag id's
 Geeft de details van die vraag
 
 #### reponse voorbeeld
-    {  
-      "id" : 123,  
-      "question": "Wilt u een vijver in ons nieuw park?",  
-      "leftlabel": "nee",  
-      "rightlabel": "ja",  
-      "fullpicture": true,  
-      "phase": 6551  
-    }   
+    {
+      "id" : 1,
+      "question": "Wat voor een vijver wil u in ons nieuw park?",
+      "project": "Heraanlegging Koning Albertpark",
+      "leftlabel": "Groot",
+      "rightlabel": "Klein",
+      "fullpicture": false,
+      "phase": 6551
+    }
 ## POST /questions/answer/
 Verzend een antwoord op een vraag
 
