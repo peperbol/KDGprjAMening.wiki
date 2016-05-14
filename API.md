@@ -52,12 +52,14 @@ Verzend een antwoord op een vraag
     {}  
 
 ## GET /questions/getimage/< question id >
-Geeft een de fullsize image van de vraag in questie
-
+Geeft een de fullsize image van de vraag in questie  
+JPEG 512x512px
 ## GET /questions/getimages/< question id >/[l of r]
-Geeft de linker/rechter keuze image van de vraag in questie
+Geeft de linker/rechter keuze image van de vraag in questie  
+JPEG 512x512px
 ## GET /phases/getcomments
-Geeft de laatste x aantal comments op deze fase
+Geeft de laatste x aantal comments op deze fase  
+JPEG 512x512px
 
 #### response voorbeeld
     {  
