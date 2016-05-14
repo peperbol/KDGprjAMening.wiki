@@ -8,14 +8,6 @@ Deze wordt voornamelijk gebruikt om te comuniceren met onze mobiele applicatie
       "error": "id not found."  
     }  
 
-## GET /questions/getlist/< phase id >
-Geeft een lijst van alle publieke vraag id's betreffende deze fase
-
-#### reponse voorbeeld
-    {  
-      "ids": [123,542,345,8425,4354,2452,456]  
-    }  
-
 ## GET /questions/getlistall
 Geeft een lijst van alle publieke vraag id's
 
@@ -61,9 +53,10 @@ Verzend een antwoord op een vraag
 
 ## GET /questions/getimage/< question id >
 Geeft een de fullsize image van de vraag in questie
+
 ## GET /questions/getimages/< question id >/[l of r]
 Geeft de linker/rechter keuze image van de vraag in questie
-## GET /phases/getcomments/< x aantal >
+## GET /phases/getcomments
 Geeft de laatste x aantal comments op deze fase
 
 #### response voorbeeld
@@ -76,7 +69,8 @@ Geeft de laatste x aantal comments op deze fase
         },  
         {  
           "id": 565,  
-          "text": "Dit lijkt mij echt een super goed initiatief.",  
+          "text": "Dit lijkt mij echt een super goed initiatief.", 
+          "time": 4584615, 
           "name": "anoniem"  
         },  
         {  
