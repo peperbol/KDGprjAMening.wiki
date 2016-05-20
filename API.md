@@ -27,7 +27,7 @@ Geeft de details van die vraag
       "leftlabel": "Groot",
       "rightlabel": "Klein",
       "fullpicture": false,
-      "phase": 6551
+      "phase": "uitvoering"
     }
 ## POST /questions/answer/
 Verzend een antwoord op een vraag
@@ -59,7 +59,6 @@ Geeft de linker/rechter keuze image van de vraag in questie
 JPEG 512x512px
 ## GET /phases/getcomments
 Geeft de laatste x aantal comments op deze fase  
-JPEG 512x512px
 
 #### response voorbeeld
     {  
