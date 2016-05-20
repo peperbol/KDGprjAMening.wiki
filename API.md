@@ -135,3 +135,133 @@ Geeft alle fases + info van de fases terug van een bepaald project
        updated_at: "2016-05-08 14:46:33"
       }
     ]
+
+## get_phase_info/{id}
+Geeft de fase info van de fase met dit id 
+
+#### response voorbeeld
+    {
+        0: {
+            id_project_phase: 1,
+            name: "Plan vastleggen",
+            enddate: "2016-05-16",
+            order: 1,
+            description: "Beslissen voor welke look we gaan bij de renovatie van het Centraal Station.",
+            bannerpath: null,
+            imagepath: null,
+            project_id: 2,
+            created_at: "2016-05-05 19:37:56",
+            updated_at: "-0001-11-30 00:00:00"
+        },
+        is_current: false
+    }
+    
+## get_events_project/{id}
+Geeft de events van het project met dit id
+
+#### response voorbeeld
+    [
+        {
+            id_event: 1,
+            startdate: "2016-05-03 17:00:00",
+            enddate: "2016-05-03 20:00:00",
+            name: "Info-avond",
+            description: "Dinsdagavond 5 mei om 17u wordt er een info-avonf gehouden waarop iedereen uitgenodigd is. Nadien is er ook de mogelijkheid om uw opmerkingen te delen.",
+            imagepath: null,
+            project_id: 2,
+            created_at: "2016-04-29 11:10:00",
+            updated_at: "-0001-11-30 00:00:00"
+        },
+        {
+            id_event: 2,
+            startdate: "2016-07-02 14:00:00",
+            enddate: "2016-07-02 17:00:00",
+            name: "Stemming ontwerpen",
+            description: "Op 2 juli 2016 om 14u is iedereen welkom om te stemmen op zijn/haar favoriete ontwerp voor de renovatie van het Centraal station. Deze stemming zal plaatsvinden in het Centraal Station zelf. Hapjes en drankjes zullen aanwezig zijn.",
+            imagepath: null,
+            project_id: 2,
+            created_at: "2016-05-08 16:37:39",
+            updated_at: "2016-05-08 16:37:39"
+        }
+    ]
+
+
+## get_questions_phase/{id}
+Geeft de fase info van de fase met dit id + geeft de questions (+info) die bij deze fase horen
+
+#### response voorbeeld
+    [
+        {
+            id_project_phase: 1,
+            name: "Plan vastleggen",
+            enddate: "2016-05-16",
+            order: 1,
+            description: "Beslissen voor welke look we gaan bij de renovatie van het Centraal Station.",
+            bannerpath: null,
+            imagepath: null,
+            project_id: 2,
+            created_at: "2016-05-05 19:37:56",
+            updated_at: "-0001-11-30 00:00:00"
+        },
+        [
+            {
+                id_question: 1,
+                questiontext: "Wilt u het Centraal station een moderne look geven of behouden we de oude look?",
+                leftlabel: "Modern",
+                rightlabel: "Oud",
+                left_picture_path: null,
+                right_picture_path: null,
+                hidden: 0,
+                project_phase_id: 1,
+                created_at: "2016-04-29 09:14:36",
+                updated_at: "-0001-11-30 00:00:00"
+            }
+        ]
+    ]
+
+## get_comments_phase/{id}
+Geeft de comments van de fase met dit id 
+
+#### response voorbeeld
+    [
+        {
+            id_comment: 1,
+            name: "Pepijn",
+            age: 20,
+            comment: "Het Centraal Station is een heel oud gebouw en we moeten de oude look respecteren!",
+            hidden: 0,
+            project_phase_id: 1,
+            gender_id: 1,
+            created_at: "2016-04-29 09:19:22",
+            updated_at: "-0001-11-30 00:00:00"
+        }
+    ]
+
+## get_question_ids
+Geeft alle question id's van huidige fases (van alle projecten) terug
+
+#### response voorbeeld
+    [
+        3,
+        4,
+        2
+    ]
+
+## post_answer
+Gaat antwoord toevoegen aan database (verwachte params zijn age, gender_id, answer, question_id)  
+Er zal geen page refresh zijn (aangezien dit gewoon met angular wordt uitgevoerd)
+
+#### response voorbeeld
+    {
+        status: "success"
+    }
+
+## post_comment
+Gaat comment toevoegen aan database (verwachte params zijn age, gender_id, comment, project_phase_id)  
+Er zal geen page refresh zijn (aangezien dit gewoon met angular wordt uitgevoerd)
+
+#### response voorbeeld
+    {
+        status: "success"
+    }
+
