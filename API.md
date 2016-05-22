@@ -27,7 +27,8 @@ Geeft de details van die vraag
       "leftlabel": "Groot",
       "rightlabel": "Klein",
       "fullpicture": false,
-      "phase": "uitvoering"
+      "phaseText": "uitvoering",
+      "phaseID": 15
     }
 ## POST /questions/answer/
 Verzend een antwoord op een vraag
