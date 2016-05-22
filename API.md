@@ -13,7 +13,7 @@ Geeft een lijst van alle publieke vraag id's
 
 #### reponse voorbeeld
     {  
-      "ids": [123,542,345,8425,4354,2452,456]  
+      "ids": ["123","542","345","8425","4354","2452","456"]  
     }  
 
 ## GET /questions/details/< id >
@@ -21,24 +21,24 @@ Geeft de details van die vraag
 
 #### reponse voorbeeld
     {
-      "id" : 1,
+      "id" : "1",
       "question": "Wat voor een vijver wil u in ons nieuw park?",
       "project": "Heraanlegging Koning Albertpark",
       "leftlabel": "Groot",
       "rightlabel": "Klein",
       "fullpicture": false,
-      "phase": 21
+      "phase": "21"
     }
 ## POST /questions/answer/
 Verzend een antwoord op een vraag
 
 #### Request voorbeeld
     {  
-      "id" : 123,  
+      "id" : "123",  
       "answer": "left",  
       "profile": {  
         "gender": "male",  
-        "age": 38  
+        "age": "38"  
       }  
     }  
 **id:** id van de vraag waar je op antwoord als getal (verplicht)  
@@ -64,17 +64,17 @@ Geeft de laatste x aantal comments op deze fase
     {  
       "comments": [  
         {  
-          "id": 564,  
+          "id": "564",  
           "text": "ik ben het echt totaaal niet eens met deze opties! ik wil ...", 
           "time": 4581322
         },  
         {  
-          "id": 565,  
+          "id": "565",  
           "text": "Dit lijkt mij echt een super goed initiatief.", 
           "time": 4584615 
         },  
         {  
-          "id": 569,  
+          "id": "569",  
           "text": "wat dachten jullie aan vissen in de vijver te laten zwemmen?",  
           "time": 4566452
         }  
