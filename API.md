@@ -65,19 +65,18 @@ Geeft de laatste x aantal comments op deze fase
       "comments": [  
         {  
           "id": 564,  
-          "text": "ik ben het echt totaaal niet eens met deze opties! ik wil ...",  
-          "name": "anoniem"  
+          "text": "ik ben het echt totaaal niet eens met deze opties! ik wil ...", 
+          "time": 4581322
         },  
         {  
           "id": 565,  
           "text": "Dit lijkt mij echt een super goed initiatief.", 
-          "time": 4584615, 
-          "name": "anoniem"  
+          "time": 4584615 
         },  
         {  
           "id": 569,  
           "text": "wat dachten jullie aan vissen in de vijver te laten zwemmen?",  
-          "name": "Gerda De Jongh"  
+          "time": 4566452
         }  
       ]  
     }  
