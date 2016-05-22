@@ -57,7 +57,7 @@ JPEG 512x512px
 ## GET /questions/getimages/< question id >/[l of r]
 Geeft de linker/rechter keuze image van de vraag in questie  
 JPEG 512x512px
-## GET /phases/getcomments
+## GET /phases/getcomments/< Phase ID >
 Geeft de laatste x aantal comments op deze fase  
 
 #### response voorbeeld
