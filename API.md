@@ -246,6 +246,40 @@ Geeft alle question id's van huidige fases (van alle projecten) terug
         2
     ]
 
+## get_question_info/{id}
+Geeft een array terug met als eerste element project info en als tweede element question info
+
+#### response voorbeeld
+    [
+       {
+          id_project: 2,
+          name: "Renovatie Centraal Station",
+          description: "Het Centraal Station is aan renovatie toe en omdat dit toch één van de iconen is van Antwerpen willen we ook jullie hierbij betrekken.",
+          startdate: "2016-05-26",
+          hidden: "0",
+          imagepath: null,
+          street: "SNCB Antwerpen Centraal Station, 2018 Antwerpen, België",
+          house_number: "1",
+          latitude: "51.22",
+          longitude: "4.42",
+          user_id: "1",
+          created_at: "2016-05-13 11:20:03",
+          updated_at: "2016-05-13 09:20:03"
+       },
+       {
+          id_question: 1,
+          questiontext: "Wilt u het Centraal station een moderne look geven of behouden we de oude look?",
+          leftlabel: "Modern",
+          rightlabel: "Oud",
+          left_picture_path: null,
+          right_picture_path: null,
+          hidden: "0",
+          project_phase_id: "1",
+          created_at: "2016-04-29 09:14:36",
+          updated_at: "-0001-11-30 00:00:00"
+       }
+    ]
+
 ## post_answer
 Gaat antwoord toevoegen aan database (verwachte params zijn age, gender_id, answer, question_id)  
 Er zal geen page refresh zijn (aangezien dit gewoon met angular wordt uitgevoerd)
