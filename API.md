@@ -264,3 +264,8 @@ Er zal geen page refresh zijn (aangezien dit gewoon met angular wordt uitgevoerd
         status: "success"
     }
 
+## get_image_side/{id}/{side}
+Gaat van een question met een bepaald id en een bepaalde side ("l" of "r") de image teruggeven in jpeg/png formaat
+
+#### response voorbeeld
+    jpeg/png bestand
