@@ -283,7 +283,13 @@ Geeft een array terug met als eerste element project info en als tweede element 
 ## post_answer
 Gaat antwoord toevoegen aan database (verwachte params zijn age, gender_id, answer, question_id)  
 Er zal geen page refresh zijn (aangezien dit gewoon met angular wordt uitgevoerd)
-
+#### request voorbeeld
+     {
+       "age": "", 
+       "gender_id": "", 
+       "answer": 0,
+       "question_id": "5"
+     }
 #### response voorbeeld
     {
         status: "success"
